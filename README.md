@@ -2,6 +2,13 @@
 
 **A free, open-source breathing pacer with biometric feedback for Android and Wear OS.**
 
+<p align="center">
+  <img src="docs/screenshots/01-home.png" width="22%" alt="Home dashboard">
+  <img src="docs/screenshots/02-practice.png" width="22%" alt="Breathing patterns">
+  <img src="docs/screenshots/03-session.png" width="22%" alt="Live breathing session">
+  <img src="docs/screenshots/04-settings.png" width="22%" alt="Settings">
+</p>
+
 OxyBeat guides your breathing with a visual, audio and haptic pacer, and can use your heart rate
 and chest movement to show how well you are following it. Everything runs on your device.
 There are no accounts, no ads, no tracking and no paywall: every feature is unlocked for everyone.
