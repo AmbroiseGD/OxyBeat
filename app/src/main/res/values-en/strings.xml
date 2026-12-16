@@ -1,0 +1,137 @@
+<resources>
+    <string name="app_name">OxyBeat</string>
+    <string name="shortcut_box_breathing">Box Breathing</string>
+    <string name="shortcut_box_breathing_long">Start Box Breathing Session</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_dnd_ready">DND: Ready</string>
+    <string name="dashboard_dnd_access_required">DND: Access Required</string>
+    <string name="dashboard_welcome">WELCOME</string>
+    <string name="dashboard_welcome_back">WELCOME BACK</string>
+    <string name="dashboard_breather">BREATHER</string>
+    <string name="dashboard_to_oxybeat">TO OXYBEAT</string>
+    <string name="dashboard_panic_button">PANIC BUTTON</string>
+    <string name="dashboard_select_practice">SELECT PRACTICE</string>
+    <string name="dashboard_default_session">Default Session</string>
+    <string name="dashboard_default_description">Uses your current settings</string>
+    <string name="dashboard_custom_presets">CUSTOM PRESETS</string>
+    <string name="dashboard_create_new">Create New Preset</string>
+    <string name="dashboard_advanced">ADVANCED</string>
+    <string name="dashboard_resonance_btn">Find your Resonance Frequency</string>
+    <string name="dashboard_streak_days">Current Streak: %1$d Days</string>
+    <string name="dashboard_focus_mode_ready">Focus Mode Ready</string>
+    <string name="dashboard_upgrade_title">OxyBeat Pro Feature</string>
+    <string name="dashboard_upgrade_unlock">Unlock premium training features:</string>
+    <string name="dashboard_free_option">FREE OPTION</string>
+    <string name="dashboard_watch_ads_desc">Watch ads to unlock Pro for the rest of the day.</string>
+    <string name="dashboard_live_market">Live Market: %1$s</string>
+    <string name="dashboard_consulting_market">Consulting market rates...</string>
+    <string name="dashboard_ads_progress">%1$d / %2$d ads watched today</string>
+    <string name="dashboard_watch_ad_btn">Watch Ad (%1$d/%2$d)</string>
+    <string name="dashboard_get_pro_btn">Get Permanent Pro</string>
+    <string name="dashboard_maybe_later">Maybe Later</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_tip_jar">☕ Tip Jar</string>
+    <string name="settings_tip_jar_desc">Support the independent development of OxyBeat.</string>
+    <string name="settings_pro_title">OxyBeat Pro</string>
+    <string name="settings_pro_active">Premium Active</string>
+    <string name="settings_pro_unlock">Unlock all features.</string>
+    <string name="settings_upgrade">Upgrade</string>
+    <string name="settings_pattern">Breathing Pattern</string>
+    <string name="settings_presets">Presets</string>
+    <string name="settings_mode">Mode</string>
+    <string name="settings_box">Box</string>
+    <string name="settings_individual">Individual</string>
+    <string name="settings_box_size">Box Size: %1$.1fs (%2$s precision)</string>
+    <string name="settings_pro_precision_note">(OxyBeat Pro required for 0.1s precision)</string>
+    <string name="settings_individual_phases">Individual Phases (0.1s precision)</string>
+    <string name="settings_session_basics">Session Basics</string>
+    <string name="settings_user_name">Your Name</string>
+    <string name="settings_breather_placeholder">Breather</string>
+    <string name="settings_start_delay">Start Delay: %1$ds</string>
+    <string name="settings_target_duration">Target Duration: %1$s</string>
+    <string name="settings_audio_haptics">Audio &amp; Haptics</string>
+    <string name="settings_audio_cues">Audio Cues</string>
+    <string name="settings_vibration_cues">Vibration Cues</string>
+    <string name="settings_edit_haptic">Edit Haptic Profile %1$s</string>
+    <string name="settings_config_audio">Configure Audio Engine %1$s</string>
+    <string name="settings_background_sound">Background Sound</string>
+    <string name="settings_preview_note">(Long-press to preview)</string>
+    <string name="settings_voice_guidance">Voice Guidance (In/Out)</string>
+    <string name="settings_advanced_tracking">Advanced Tracking</string>
+    <string name="settings_breathing">Breathing</string>
+    <string name="settings_none">None</string>
+    <string name="settings_wearable">Wearable</string>
+    <string name="settings_heart_rate">Heart Rate</string>
+    <string name="settings_test_ppg">Test PPG Sensor</string>
+    <string name="settings_security_system">Security &amp; System</string>
+    <string name="settings_panic_detection">Panic Detection</string>
+    <string name="settings_show_panic">Show Panic Button on Dashboard</string>
+    <string name="settings_recalibrate_hr">Recalibrate Resting HR</string>
+    <string name="settings_grant_dnd">Grant DND Access</string>
+    <string name="settings_credits_legal">Credits &amp; Legal</string>
+    <string name="settings_music_attribution">Music Attribution</string>
+    <string name="settings_watch_onboarding">Watch Onboarding Again</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_oxybeat">OxyBeat</string>
+    <string name="onboarding_resonant_pulse" translatable="false">The Resonant Pulse</string>
+    <string name="onboarding_welcome_desc">Train your nervous system with biometric breathwork tailored to your heartbeat.</string>
+    <string name="onboarding_audio_title">Breathe to your Soundtrack</string>
+    <string name="onboarding_audio_desc">OxyBeat is the first pacer that overlays directly on Spotify and YouTube. Breathe to your own music without interruptions.</string>
+    <string name="onboarding_distractions_title">Minimize Distractions</string>
+    <string name="onboarding_distractions_desc">OxyBeat can automatically enable \'Do Not Disturb\' during your sessions to ensure total focus.</string>
+    <string name="onboarding_enable_dnd">Enable DND Access</string>
+    <string name="onboarding_focus_ready">Focus Mode Ready</string>
+    <string name="onboarding_name_question">What should we call you?</string>
+    <string name="onboarding_name_label">First Name</string>
+    <string name="onboarding_name_desc">Next, you\'ll be able to find your personal Resonance Frequency through a quick biometric scan.</string>
+    <string name="onboarding_biometric_title">Biometric Baseline</string>
+    <string name="onboarding_biometric_desc">OxyBeat uses your Resting Heart Rate to detect stress anomalies accurately.</string>
+    <string name="onboarding_resting_hr">Resting HR: %1$d BPM</string>
+    <string name="onboarding_health_connect">Fetched from Health Connect</string>
+    <string name="onboarding_default_baseline">No data found. We\'ll use a standard baseline.</string>
+    <string name="onboarding_retry_fetch">Retry Fetch</string>
+
+    <!-- Presets -->
+    <string name="presets_edit_title">Edit Preset</string>
+    <string name="presets_new_title">New Preset</string>
+    <string name="presets_back">Back</string>
+    <string name="presets_save">Save</string>
+    <string name="presets_name_label">Preset Name</string>
+    <string name="presets_custom_practice">Custom Practice</string>
+    <string name="presets_inhale">Inhale</string>
+    <string name="presets_hold_in">Hold In</string>
+    <string name="presets_exhale">Exhale</string>
+    <string name="presets_hold_out">Hold Out</string>
+    <string name="presets_duration_label">Session Duration: %1$dm</string>
+    <string name="presets_delete">Delete Preset</string>
+    <string name="presets_pacer_style">Pacer Style</string>
+    <string name="presets_background_sound">Background Sound</string>
+    <!-- Main & Navigation -->
+    <string name="bottom_nav_home">Home</string>
+    <string name="bottom_nav_history">History</string>
+    <string name="bottom_nav_alarms">Alarms</string>
+    <string name="bottom_nav_settings">Settings</string>
+    <string name="main_dnd_onboarding_title">Minimize Distractions</string>
+    <string name="main_dnd_onboarding_desc">OxyBeat requires focus. The app can automatically silence notifications during your sessions to prevent interruptions. Would you like to set this up now?</string>
+    <string name="main_dnd_confirm">Yes, let\'s go</string>
+    <string name="main_dnd_dismiss">No, thanks</string>
+    <!-- Breathing Session -->
+    <string name="breathing_panic_active">PANIC MODE ACTIVE</string>
+    <string name="breathing_start">START</string>
+    <string name="breathing_pause">PAUSE</string>
+    <string name="breathing_stop">STOP</string>
+    <string name="breathing_flow">Respiratory Flow</string>
+    <string name="breathing_match">MATCH</string>
+    <string name="history_title">Insights</string>
+    <string name="history_empty_state">No sessions logged yet.</string>
+    <string name="history_recent">Recent History</string>
+
+    <string name="settings_restart_title">Restart Required</string>
+    <string name="settings_restart_desc">To apply the new language across all features (including notifications), OxyBeat needs to restart. Restart now?</string>
+    <string name="settings_restart_confirm">Restart Now</string>
+    <string name="settings_restart_later">Later</string>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">OxyBeat</string>
+    <string name="tile_description">レジリエンスデータとセッションへのクイックアクセス。</string>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">OxyBeat</string>
+    <string name="tile_description">회복력 데이터 및 세션에 빠르게 액세스하세요.</string>
+</resources>

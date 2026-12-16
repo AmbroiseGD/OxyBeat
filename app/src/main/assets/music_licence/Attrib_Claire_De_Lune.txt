@@ -1,0 +1,11 @@
+Clair de Lune (from Suite bergamasque) - audio asset: res/raw/clair_de_lune.ogg
+
+Composition: Claude Debussy (1862-1918) - public domain.
+Recording:   "Clair de lune (Claude Debussy) Suite bergamasque", performed by Laurens Goedhart (piano), 2011.
+             Licensed under Creative Commons Attribution 3.0 Unported (CC BY 3.0):
+             https://creativecommons.org/licenses/by/3.0/
+Source:      https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg
+             https://soundcloud.com/laurensgoedhart/claude-debussys-clair-de-lune
+Changes:     none to the audio itself (Ogg Vorbis file as published on Wikimedia Commons).
+
+This recording is NOT covered by the GPL that applies to OxyBeat's source code; it keeps its CC BY 3.0 license.

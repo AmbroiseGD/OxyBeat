@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <capability android:name="actions.intent.START_EXERCISE">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="@string/oxybeat_application_id"
+            android:targetClass="com.example.breathing.MainActivity">
+            <parameter
+                android:name="exercise.name"
+                android:key="name"/>
+            <data android:scheme="oxybeat" android:host="breathe" />
+        </intent>
+    </capability>
+
+    <capability android:name="actions.intent.STOP_EXERCISE">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="@string/oxybeat_application_id"
+            android:targetClass="com.example.breathing.MainActivity">
+            <data android:scheme="oxybeat" android:host="stop" />
+        </intent>
+    </capability>
+
+    <capability android:name="actions.intent.OPEN_APP_FEATURE">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="@string/oxybeat_application_id"
+            android:targetClass="com.example.breathing.MainActivity">
+            <parameter
+                android:name="feature"
+                android:key="feature"/>
+            <data android:scheme="oxybeat" android:host="open" />
+        </intent>
+    </capability>
+
+    <!-- Inline Inventory for OPEN_APP_FEATURE -->
+    <shortcut
+        android:shortcutId="history"
+        android:shortcutShortLabel="@string/bottom_nav_history">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding android:key="feature" android:value="history" />
+        </capability-binding>
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="oxybeat://history" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="settings"
+        android:shortcutShortLabel="@string/bottom_nav_settings">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding android:key="feature" android:value="settings" />
+        </capability-binding>
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="oxybeat://settings" />
+    </shortcut>
+
+    <!-- Specific Shortcut for Box Breathing -->
+    <shortcut
+        android:shortcutId="box_breathing"
+        android:enabled="true"
+        android:icon="@drawable/logo_clean"
+        android:shortcutShortLabel="@string/shortcut_box_breathing"
+        android:shortcutLongLabel="@string/shortcut_box_breathing_long">
+        <capability-binding android:key="actions.intent.START_EXERCISE">
+            <parameter-binding android:key="exercise.name" android:value="@string/shortcut_box_breathing"/>
+        </capability-binding>
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="oxybeat://breathe?pattern=4,4,4,4&amp;name=Box%20Breathing" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="meditation"
+        android:shortcutShortLabel="@string/presets_custom_practice">
+        <capability-binding android:key="actions.intent.START_EXERCISE">
+            <parameter-binding android:key="exercise.name" android:value="meditation" />
+        </capability-binding>
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="oxybeat://breathe?pattern=5,5,5,5&amp;name=Meditation" />
+    </shortcut>
+</shortcuts>
